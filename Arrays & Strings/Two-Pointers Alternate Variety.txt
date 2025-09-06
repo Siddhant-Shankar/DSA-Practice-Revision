@@ -1,0 +1,16 @@
+for when a problem has two inputs
+
+function fn(arr 1, arr2): 
+    i = j = 0
+    while (i < arr1.length AND j < arr2.length): 
+        Do some logic here depending on the problem
+        and then incrememnt either 1 or both of them
+    
+    //We also need to make sure both iterables are exhausted so we create additional individual loops for both i and j
+    while i < arr1.length:
+        Do some logic here depending on the problem
+        i++
+
+    while j < arr2.length:
+        Do some logic here depending on the problem
+        j++

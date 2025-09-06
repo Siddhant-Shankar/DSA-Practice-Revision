@@ -1,0 +1,10 @@
+Start the pointers at the edges of the input. Move them towards each other until they meet.
+
+function func(arr):
+    int left = 0;
+    int right = arr.length - 1;
+    while left < right:
+        //Do some logic depending on the problem, then incremement one or both of the indices:
+        left++
+        right++ 
+        Both left++ and right++
