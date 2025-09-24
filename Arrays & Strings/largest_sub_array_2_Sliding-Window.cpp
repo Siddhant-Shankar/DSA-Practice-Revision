@@ -18,7 +18,8 @@
         while(current > 1) { 
             if (s[left] == '0') { 
                 current--;
-            } left--;
+            } 
+            left++; //this happens outside the if staatement as if the condition is broken we always shrink the sub array
         }
 
         answer = max(answer, right - left + 1);
