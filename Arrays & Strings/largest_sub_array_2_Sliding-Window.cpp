@@ -7,23 +7,18 @@
  What is the length of the longest substring achievable that contains only "1"?*/
 
  int find_largest(string s)  { 
-    int left = 0;
-    int current = 0;
-    int answer = 0;
-
-    for (int right = 0; right < s.size(); s++) { 
+    //Current holds the number of 0s in the list
+   int left = current = ans = 0;
+   for(int right = 0; right < s.size(); right++) { 
         if (s[right] == '0') { 
-            current++;
+            current += 1;
         }
-        while(current > 1) { 
+        if (current > 1) { 
             if (s[left] == '0') { 
-                current--;
-            } 
-            left++; //this happens outside the if staatement as if the condition is broken we always shrink the sub array
+                current -= 1
+            }
+            left++;
         }
-
-        answer = max(answer, right - left + 1);
-    }
-        return answer;
-
+   }
+   answer = max(answer, right - left + 1);
  }
